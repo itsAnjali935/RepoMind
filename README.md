@@ -282,5 +282,6 @@ npm run build
   - Token-by-token SSE streaming for `/api/chat`.
   - Background job queue (e.g., Celery/ARQ) for multi-worker production deployments.
 
-##Developed By
-#Anjali Kumari
+## 👩‍💻 Developed By
+
+**Anjali Kumari**
