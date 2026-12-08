@@ -281,3 +281,6 @@ npm run build
   - Tree-sitter grammars for TypeScript, JavaScript, and Go.
   - Token-by-token SSE streaming for `/api/chat`.
   - Background job queue (e.g., Celery/ARQ) for multi-worker production deployments.
+
+##Developed By
+#Anjali Kumari
