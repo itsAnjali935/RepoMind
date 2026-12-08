@@ -1,0 +1,41 @@
+{
+  "benchmark_name": "RepoMind Sample Codebase & Abstention Benchmark",
+  "description": "Reference benchmark schema demonstrating grounded code retrieval, line-range validation, and abstention cases.",
+  "cases": [
+    {
+      "case_id": "sample_requests_sessions",
+      "repository_identifier": "psf/requests",
+      "question": "Where is Session.request implemented and how are PreparedRequests prepared and sent?",
+      "expected_answer_facts": [
+        "Session.request",
+        "prepare_request",
+        "send"
+      ],
+      "expected_source_file": "src/requests/sessions.py",
+      "expected_line_range": [450, 620],
+      "sufficient_evidence_exists": true
+    },
+    {
+      "case_id": "sample_requests_auth",
+      "repository_identifier": "psf/requests",
+      "question": "How is HTTPBasicAuth implemented and how does it attach the Authorization header?",
+      "expected_answer_facts": [
+        "HTTPBasicAuth",
+        "_basic_auth_str",
+        "Authorization"
+      ],
+      "expected_source_file": "src/requests/auth.py",
+      "expected_line_range": [1, 130],
+      "sufficient_evidence_exists": true
+    },
+    {
+      "case_id": "sample_abstention_nonexistent",
+      "repository_identifier": "psf/requests",
+      "question": "Where is the blockchain_quantum_ledger_sync module implemented in this repository?",
+      "expected_answer_facts": [],
+      "expected_source_file": null,
+      "expected_line_range": null,
+      "sufficient_evidence_exists": false
+    }
+  ]
+}
